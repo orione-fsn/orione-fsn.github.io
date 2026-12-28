@@ -1,0 +1,8 @@
+# List entries in the order the editor's file explorer shows them: folders
+# first, then files, each in alphabetical order.
+
+.husky/_
+
+.release-please-manifest.json
+CHANGELOG.md
+package-lock.json

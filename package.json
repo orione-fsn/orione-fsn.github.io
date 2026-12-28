@@ -1,0 +1,37 @@
+{
+   "name": "orione-fsn.github.io",
+   "version": "0.0.0",
+   "private": true,
+   "description": "My personal website: the entry point to who I am, what I know and what I do.",
+   "repository": "github:orione-fsn/orione-fsn.github.io",
+   "author": {
+      "name": "Fabio Orione",
+      "email": "orione.fsn@gmail.com",
+      "url": "https://github.com/orione-fsn"
+   },
+   "license": "UNLICENSED",
+   "homepage": "https://github.com/orione-fsn/orione-fsn.github.io#readme",
+   "bugs": {
+      "url": "https://github.com/orione-fsn/orione-fsn.github.io/issues"
+   },
+   "keywords": [],
+   "scripts": {
+      "format": "prettier --write .",
+      "format:check": "prettier --check .",
+      "prepare": "husky"
+   },
+   "lint-staged": {
+      "*": "prettier --write --ignore-unknown"
+   },
+   "devDependencies": {
+      "@commitlint/cli": "^21.3.0",
+      "@commitlint/config-conventional": "^21.3.0",
+      "husky": "^9.1.7",
+      "lint-staged": "^17.7.1",
+      "prettier": "^3.10.3"
+   },
+   "packageManager": "npm@12.2.2",
+   "engines": {
+      "node": "^26"
+   }
+}

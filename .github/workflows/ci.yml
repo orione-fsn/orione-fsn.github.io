@@ -1,0 +1,33 @@
+name: CI
+
+on:
+   pull_request:
+   push:
+      branches: [main]
+
+# cancel superseded runs on pull requests only
+concurrency:
+   group: ci-${{ github.event.pull_request.number || github.ref }}
+   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+   HUSKY: 0
+
+jobs:
+   validate:
+      name: validate
+      runs-on: ubuntu-latest
+      permissions:
+         contents: read
+      steps:
+         - uses: actions/checkout@v7
+
+         - uses: actions/setup-node@v7
+           with:
+              node-version-file: .nvmrc
+              cache: npm
+
+         - run: npm ci --prefer-offline --no-audit --fund=false
+
+         - name: Prettier
+           run: npm run format:check

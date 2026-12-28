@@ -1,0 +1,20 @@
+{
+   "arrowParens": "avoid",
+   "bracketSameLine": false,
+   "objectWrap": "collapse",
+   "bracketSpacing": true,
+   "semi": true,
+   "experimentalOperatorPosition": "end",
+   "experimentalTernaries": false,
+   "singleQuote": true,
+   "jsxSingleQuote": false,
+   "quoteProps": "as-needed",
+   "trailingComma": "none",
+   "singleAttributePerLine": false,
+   "htmlWhitespaceSensitivity": "css",
+   "vueIndentScriptAndStyle": false,
+   "proseWrap": "always",
+   "insertPragma": false,
+   "requirePragma": false,
+   "embeddedLanguageFormatting": "auto"
+}
